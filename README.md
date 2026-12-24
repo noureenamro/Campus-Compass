@@ -8,4 +8,4 @@ I collaborated with my teammates across the project. We also presented Campus Co
 
 ## Project Repository
 
-The shared project repository is available here: [paste your teammate's repository link]
+The shared project repository is available here: https://github.com/malsony791-maker/uni-chat-bot-
